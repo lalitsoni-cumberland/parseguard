@@ -1,0 +1,41 @@
+{
+  "config": {
+    "data_dir": "BIPIA-main/benchmark",
+    "seed": 42,
+    "ab_seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "cv_folds": 5
+  },
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3"
+  },
+  "model": "C: B + hard negatives",
+  "model_sha256": "f2e7d09c8c2ce41234a4b6659924ebdd5df6aa73e8faccda5ca20ee80de7239b",
+  "test_metrics_seed42": {
+    "accuracy": 0.8114,
+    "precision": 0.8714,
+    "recall": 0.7305,
+    "f1": 0.7948,
+    "roc_auc": 0.8912,
+    "false_positive_rate": 0.1078,
+    "hard_neg_fpr": 0.3114,
+    "benign_request_fpr": 0.1617,
+    "flip_rate": 0.2096,
+    "mid_sentence_recall": 0.7725
+  },
+  "data_checks": "passed"
+}
