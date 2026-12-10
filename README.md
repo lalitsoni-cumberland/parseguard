@@ -2,7 +2,7 @@
 
 **A lightweight firewall that catches prompt injections hidden in documents before a RAG chatbot reads them.**
 
-MSAI-699-B01 Capstone · University of the Cumberlands · Fall 2026
+MSAI-699-B01 Capstone · University of the Cumberlands · Fall 2026<br>
 Lalit Kumar Soni · Instructor: Gamini Bulumulle
 
 ---
