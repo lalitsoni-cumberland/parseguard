@@ -1,0 +1,11 @@
+# Dataset is downloaded separately (see README)
+BIPIA-main/
+*.zip
+
+# Python and Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local secrets, never commit these
+.env
