@@ -47,7 +47,7 @@ A few findings worth calling out:
 | `parseguard_model_C.joblib` | The trained final model, saved by the Week 6 notebook. |
 | `run_record.json` | Settings, library versions, test scores, and the model's SHA-256 fingerprint, so the run can be checked. |
 | `requirements.txt` | Python packages needed. |
-| `reports/` | The weekly reports and the final report (PDF). |
+| `report/` | The weekly reports and the final report (PDF). |
 
 ## How to run it
 
